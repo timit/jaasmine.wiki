@@ -1,4 +1,4 @@
-# A guide to common JAASmine use cases.
+# Common JAASmine use cases.
 
 <wiki:toc max_depth="2"/>
 
